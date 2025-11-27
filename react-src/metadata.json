@@ -1,0 +1,5 @@
+{
+  "name": "Etendo Headless UI",
+  "description": "A dynamic UI generator based on OpenAPI specifications with a simulated AI assistant.",
+  "requestFramePermissions": []
+}

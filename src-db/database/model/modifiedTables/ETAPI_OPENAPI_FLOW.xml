@@ -1,0 +1,9 @@
+<?xml version="1.0"?>
+  <database name="MODIFIED TABLE ETAPI_OPENAPI_FLOW">
+    <table name="ETAPI_OPENAPI_FLOW" primaryKey="ETAPI_OPENAPI_FLOW_KEY">
+      <column name="EM_ETAPIT_OPEN_TOOL" primaryKey="false" required="false" type="VARCHAR" size="1" autoIncrement="false">
+        <default/>
+        <onCreateDefault/>
+      </column>
+    </table>
+  </database>
